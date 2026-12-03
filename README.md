@@ -1,158 +1,165 @@
-<h1 align="center">Hi there, I'm Yusuf Öndü 👋</h1>
-<h3 align="center">💻 Software Engineer @ Appcent &nbsp;|&nbsp; ⚡ Full-stack, from the interface to the infrastructure</h3>
-
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=800&color=2563EB&center=true&vCenter=true&width=780&lines=Shipping+production+web+apps+on+high-traffic+platforms;TypeScript+everywhere%3A+React%2C+Next.js%2C+Vue%2C+Angular;Owning+the+API+contract+and+the+pipeline+behind+it;Fintech%2C+HR+tech%2C+telecom%2C+retail+and+aviation" alt="Typing SVG" />
-  </a>
+  <img src="assets/header.svg" alt="Yusuf Öndü — Software Engineer @ Appcent" width="800" />
 </p>
 
 <p align="center">
-  <a href="https://www.yusufondu.com"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/yusufondu/"><img src="https://img.shields.io/badge/LinkedIn-%231E77B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://medium.com/@yusufondu"><img src="https://img.shields.io/badge/Medium-%2312100E.svg?style=for-the-badge&logo=medium&logoColor=white" /></a>
-  <a href="mailto:yusufondu@gmail.com"><img src="https://img.shields.io/badge/Gmail-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=yusufondu&label=Profile%20views&color=2563EB&style=for-the-badge" />
+  <a href="https://www.yusufondu.com"><img src="https://img.shields.io/badge/PORTFOLIO-0a0612?style=flat-square&logo=googlechrome&logoColor=22e0ff&labelColor=0a0612" /></a>
+  <a href="https://www.linkedin.com/in/yusufondu/"><img src="https://img.shields.io/badge/LINKEDIN-0a0612?style=flat-square&logo=linkedin&logoColor=22e0ff&labelColor=0a0612" /></a>
+  <a href="https://medium.com/@yusufondu"><img src="https://img.shields.io/badge/MEDIUM-0a0612?style=flat-square&logo=medium&logoColor=22e0ff&labelColor=0a0612" /></a>
+  <a href="mailto:yusufondu@gmail.com"><img src="https://img.shields.io/badge/GMAIL-0a0612?style=flat-square&logo=gmail&logoColor=22e0ff&labelColor=0a0612" /></a>
+  <img src="https://komarev.com/ghpvc/?username=yusufondu&label=VISITORS&color=22e0ff&style=flat-square" />
 </p>
 
 ---
-
-### 🚀 About Me
-
-```yaml
-name: Yusuf Öndü
-role: Software Engineer
-company: Appcent
-location: Istanbul, Türkiye 🇹🇷
-domains:
-  - Fintech
-  - HR Tech
-  - Telecommunications
-  - Retail & E-commerce
-  - Aviation
-currently_exploring:
-  - C# / .NET
-  - Azure, coming from AWS
-  - MCP and agent-facing product design
-mission: |
-  Building web applications end to end: the interface,
-  the API contract, and the pipeline that puts them in production.
-writes_at: https://www.yusufondu.com/writing
-```
-
----
-
-## 🧰 My Tech Stack
-
-### ⚙️ Backend & APIs
-
-<p>
-  <a href="https://nodejs.org"><img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" /></a>
-  <a href="https://nestjs.com"><img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" /></a>
-  <a href="https://expressjs.com"><img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" /></a>
-  <a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /></a>
-  <a href="https://graphql.org"><img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/REST%20API-005571?style=for-the-badge&logo=swagger&logoColor=white" />
-</p>
-
-### 🎨 Frontend
-
-<p>
-  <a href="https://www.typescriptlang.org"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" /></a>
-  <a href="https://react.dev"><img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" /></a>
-  <a href="https://nextjs.org"><img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" /></a>
-  <a href="https://vuejs.org"><img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" /></a>
-  <a href="https://nuxt.com"><img src="https://img.shields.io/badge/Nuxt-00DC82?style=for-the-badge&logo=nuxtdotjs&logoColor=white" /></a>
-  <a href="https://angular.dev"><img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" /></a>
-  <a href="https://tailwindcss.com"><img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" /></a>
-</p>
-
-### 🗄️ Data & Caching
-
-<p>
-  <a href="https://www.postgresql.org"><img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" /></a>
-  <a href="https://www.mongodb.com"><img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" /></a>
-  <a href="https://redis.io"><img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" /></a>
-</p>
-
-### ☁️ Cloud, DevOps & CI/CD
-
-<p>
-  <a href="https://aws.amazon.com"><img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" /></a>
-  <a href="https://www.docker.com"><img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" /></a>
-  <a href="https://nginx.org"><img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" /></a>
-  <a href="https://vercel.com"><img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <a href="https://github.com/features/actions"><img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" /></a>
-  <a href="https://docs.gitlab.com/ee/ci/"><img src="https://img.shields.io/badge/GitLab%20CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" /></a>
-  <a href="https://www.jenkins.io"><img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" /></a>
-</p>
-
-### 📱 Mobile
-
-<p>
-  <a href="https://reactnative.dev"><img src="https://img.shields.io/badge/React%20Native-61DAFB?style=for-the-badge&logo=react&logoColor=black" /></a>
-  <a href="https://expo.dev"><img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" /></a>
-</p>
-
-### 🧪 Testing & Quality
-
-<p>
-  <a href="https://vitest.dev"><img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" /></a>
-  <a href="https://playwright.dev"><img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logoColor=white" /></a>
-  <a href="https://jestjs.io"><img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" /></a>
-  <a href="https://www.cypress.io"><img src="https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white" /></a>
-  <a href="https://sentry.io"><img src="https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white" /></a>
-  <a href="https://storybook.js.org"><img src="https://img.shields.io/badge/Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white" /></a>
-</p>
-
----
-
-## 🛠️ Side Project
 
 <table>
   <tr>
-    <td width="60%" valign="top">
-      <h3>🏝️ Bozcaada App</h3>
-      <p>
-        A React Native (Expo) app for the island of Bozcaada, published on the
-        App Store, with a landing page and a backoffice for the content.
-        Built solo.
-      </p>
-      <p>
-        <a href="https://apps.apple.com/tr/app/bozcaada-app/id6745732968"><img src="https://img.shields.io/badge/App%20Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" /></a>
-        <a href="https://www.bozcaada.app/"><img src="https://img.shields.io/badge/Landing-2563EB?style=flat-square&logo=googlechrome&logoColor=white" /></a>
-        <a href="https://backoffice.bozcaada.app/"><img src="https://img.shields.io/badge/Backoffice-475569?style=flat-square&logo=googlechrome&logoColor=white" /></a>
-      </p>
+    <td width="46%" valign="top">
+      <img src="assets/yusuf-8bit.png" alt="Yusuf Öndü" width="100%" />
     </td>
-    <td width="40%" valign="top">
-      <h4>Stack</h4>
-      <p>
-        <img src="https://img.shields.io/badge/React%20Native-61DAFB?style=flat-square&logo=react&logoColor=black" />
-        <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-      </p>
-      <h4>Scope</h4>
-      <p>App, landing page, backoffice and the release process.</p>
+    <td width="54%" valign="top">
+
+```prolog
+> whoami
+
+  USER .......... Yusuf Öndü
+  ROLE .......... Software Engineer
+  COMPANY ....... Appcent
+  LOCATION ...... Istanbul, Türkiye
+  STACK ......... Full-stack — interface to infrastructure
+
+> domains --list
+
+  [#] Fintech        [#] HR Tech
+  [#] Telecom        [#] Retail & E-commerce
+  [#] Aviation
+
+> now_loading
+
+  C# / .NET  ·  Azure (from AWS)  ·  MCP & agent-facing design
+
+> cat mission.txt
+
+  Building web applications end to end: the interface,
+  the API contract, and the pipeline behind them.
+```
+
+  <sub>▸ writes at <a href="https://www.yusufondu.com/writing">yusufondu.com/writing</a></sub>
     </td>
   </tr>
 </table>
 
 ---
 
-## 📊 GitHub Stats
+## ▚ TECH STACK
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=yusufondu&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+**Backend & APIs**
+
+<p>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express-0a0612?style=flat-square&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST%20API-005571?style=flat-square&logo=swagger&logoColor=white" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yusufondu&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
+**Frontend · Expert**
+
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Next.js-0a0612?style=flat-square&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D" />
+  <img src="https://img.shields.io/badge/Nuxt-0a0612?style=flat-square&logo=nuxtdotjs&logoColor=00DC82" />
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind-0a0612?style=flat-square&logo=tailwindcss&logoColor=06B6D4" />
+</p>
+
+**Data & Caching**
+
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
+</p>
+
+**Cloud, DevOps & CI/CD**
+
+<p>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=FF9900" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vercel-0a0612?style=flat-square&logo=vercel&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitLab%20CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" />
+</p>
+
+**Mobile**
+
+<p>
+  <img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Expo-0a0612?style=flat-square&logo=expo&logoColor=white" />
+  <img src="https://img.shields.io/badge/Flutter-0a0612?style=flat-square&logo=flutter&logoColor=54C5F8" />
+  <img src="https://img.shields.io/badge/Swift-0a0612?style=flat-square&logo=swift&logoColor=F05138" />
+  <img src="https://img.shields.io/badge/Kotlin-0a0612?style=flat-square&logo=kotlin&logoColor=A78BFA" />
+</p>
+
+**Testing & Quality**
+
+<p>
+  <img src="https://img.shields.io/badge/Vitest-0a0612?style=flat-square&logo=vitest&logoColor=6E9F18" />
+  <img src="https://img.shields.io/badge/Playwright-0a0612?style=flat-square&logo=playwright&logoColor=2EAD33" />
+  <img src="https://img.shields.io/badge/Jest-0a0612?style=flat-square&logo=jest&logoColor=C21325" />
+  <img src="https://img.shields.io/badge/Cypress-0a0612?style=flat-square&logo=cypress&logoColor=white" />
+  <img src="https://img.shields.io/badge/Sentry-0a0612?style=flat-square&logo=sentry&logoColor=white" />
+  <img src="https://img.shields.io/badge/Storybook-0a0612?style=flat-square&logo=storybook&logoColor=FF4785" />
 </p>
 
 ---
 
-<p align="center">
-  <i>"Because I choose to."</i><br>
-  <sub>Neo, The Matrix Revolutions</sub>
+## ▚ HEADING TOWARD
+
+<p>
+  <img src="https://img.shields.io/badge/C%23-0a0612?style=flat-square&logo=csharp&logoColor=A78BFA" />
+  <img src="https://img.shields.io/badge/.NET-0a0612?style=flat-square&logo=dotnet&logoColor=A78BFA" />
+  <img src="https://img.shields.io/badge/Azure-0a0612?style=flat-square&logo=microsoftazure&logoColor=3DA7F5" />
+  <img src="https://img.shields.io/badge/Azure%20DevOps-0a0612?style=flat-square&logo=azuredevops&logoColor=3DA7F5" />
+  <img src="https://img.shields.io/badge/Kubernetes-0a0612?style=flat-square&logo=kubernetes&logoColor=5BA3F5" />
+  <img src="https://img.shields.io/badge/Terraform-0a0612?style=flat-square&logo=terraform&logoColor=A78BFA" />
+  <img src="https://img.shields.io/badge/Kafka-0a0612?style=flat-square&logo=apachekafka&logoColor=E8F8FF" />
+  <img src="https://img.shields.io/badge/Cosmos%20DB-0a0612?style=flat-square&logo=microsoftazure&logoColor=3DA7F5" />
+  <img src="https://img.shields.io/badge/Rust-0a0612?style=flat-square&logo=rust&logoColor=F74C00" />
 </p>
+
+---
+
+## ▚ STATS
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=yusufondu&theme=tokyonight&hide_border=true&background=0A0612&ring=22E0FF&fire=FF2DB7&currStreakLabel=39FF14&sideLabels=E8F8FF&dates=7FA8E0" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yusufondu&theme=tokyo-night&hide_border=true&bg_color=0A0612&color=22E0FF&line=FF2DB7&point=39FF14&area=true" alt="Activity Graph" />
+</p>
+
+---
+
+**▸ SELECTED WORK** &nbsp;·&nbsp; <a href="https://www.yusufondu.com/cv">Full&nbsp;CV</a>
+
+- **MediaMarkt** — retail & e-commerce platform
+- **Pegasus** — self-service kiosk screens for aviation
+- **Sipay** — enterprise frontend for a fintech payments platform &nbsp;·&nbsp; <a href="https://kurumsal.sipay.com.tr/">Corporate</a> &nbsp;·&nbsp; <a href="https://onboarding.sipay.com.tr/">Onboarding</a>
+- **Arçelik** — "Mucize Lezzetler" recipe platform &nbsp;·&nbsp; <a href="https://mucizelezzetlertvapp.arcelik.com/">TV&nbsp;App</a> &nbsp;·&nbsp; <a href="https://tarifmucizelezzetler.arcelik.com.tr/">Recipes</a>
+- **EspressoLab** — internal admin dashboard for retail operations
+- **Bozcaada App** — React Native (Expo) app for the island, on the App Store &nbsp;·&nbsp; <a href="https://apps.apple.com/tr/app/bozcaada-app/id6745732968">App&nbsp;Store</a> &nbsp;·&nbsp; <a href="https://www.bozcaada.app/">Landing</a> &nbsp;·&nbsp; <a href="https://backoffice.bozcaada.app/">Backoffice</a>
+
+<br>
+
+```
+> cat ~/.philosophy
+  "Because I choose to."  — Neo, The Matrix Revolutions
+```
