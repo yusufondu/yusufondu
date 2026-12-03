@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://www.yusufondu.com"><img src="https://img.shields.io/badge/PORTFOLIO-0a0612?style=flat-square&logo=googlechrome&logoColor=22e0ff&labelColor=0a0612" /></a>
-  <a href="https://www.linkedin.com/in/yusufondu/"><img src="https://img.shields.io/badge/LINKEDIN-0a0612?style=flat-square&logo=linkedin&logoColor=22e0ff&labelColor=0a0612" /></a>
-  <a href="https://medium.com/@yusufondu"><img src="https://img.shields.io/badge/MEDIUM-0a0612?style=flat-square&logo=medium&logoColor=22e0ff&labelColor=0a0612" /></a>
-  <a href="mailto:yusufondu@gmail.com"><img src="https://img.shields.io/badge/GMAIL-0a0612?style=flat-square&logo=gmail&logoColor=22e0ff&labelColor=0a0612" /></a>
-  <img src="https://komarev.com/ghpvc/?username=yusufondu&label=VISITORS&color=22e0ff&style=flat-square" />
+  <a href="https://www.yusufondu.com"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/yusufondu/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://medium.com/@yusufondu"><img src="https://img.shields.io/badge/Medium-00AB6C?style=for-the-badge&logo=medium&logoColor=white" /></a>
+  <a href="mailto:yusufondu@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=yusufondu&label=Visitors&color=FF2DB7&style=for-the-badge" />
 </p>
 
 ---
