@@ -52,10 +52,9 @@
   <img src="https://img.shields.io/badge/Redis-010600?style=flat-square&logo=redis&logoColor=39FF14" />
 </p>
 
-**Cloud, DevOps & CI/CD**
+**DevOps & CI/CD**
 
 <p>
-  <img src="https://img.shields.io/badge/AWS-010600?style=flat-square&logo=amazonwebservices&logoColor=39FF14" />
   <img src="https://img.shields.io/badge/Docker-010600?style=flat-square&logo=docker&logoColor=39FF14" />
   <img src="https://img.shields.io/badge/Nginx-010600?style=flat-square&logo=nginx&logoColor=39FF14" />
   <img src="https://img.shields.io/badge/Vercel-010600?style=flat-square&logo=vercel&logoColor=39FF14" />
