@@ -12,13 +12,6 @@
 
 ---
 
-<table>
-  <tr>
-    <td width="46%" valign="top">
-      <img src="assets/yusuf-8bit.png" alt="Yusuf Öndü" width="100%" />
-    </td>
-    <td width="54%" valign="top">
-
 ```prolog
 > whoami
 
@@ -36,18 +29,15 @@
 
 > now_loading
 
-  C# / .NET  ·  Azure (from AWS)  ·  MCP & agent-facing design
+  BACKEND ....... C# · ASP.NET Core · PostgreSQL
+  CLOUD ......... Azure — containerize & deploy, then design for
+                 secure access, reliable delivery, observability
 
 > cat mission.txt
 
   Building web applications end to end: the interface,
   the API contract, and the pipeline behind them.
 ```
-
-  <sub>▸ writes at <a href="https://www.yusufondu.com/writing">yusufondu.com/writing</a></sub>
-    </td>
-  </tr>
-</table>
 
 ---
 
